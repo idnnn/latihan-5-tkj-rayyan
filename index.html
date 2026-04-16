@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Soal</title>
+  <style>
+    body {
+      background-color: #e0f7fa;
+      font-family: Arial, sans-serif;
+    }
+
+    h1, h2, h3 {
+      text-align: center;
+      color: #1565c0;
+    }
+
+    h2 { color: #1976d2; }
+    h3 { color: #1e88e5; }
+
+    .panel {
+      background-color: white;
+      width: 50%;
+      margin: 20px auto;
+      padding: 20px;
+      border-radius: 10px;
+    }
+
+    .panel img {
+      display: block;
+      margin: 0 auto 15px auto;
+    }
+
+    .panel label {
+      display: block;
+      margin-bottom: 5px;
+      color: #333;
+    }
+
+    .panel input[type="text"],
+    .panel select {
+      width: 100%;
+      padding: 8px;
+      margin-bottom: 15px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      box-sizing: border-box;
+    }
+
+    .soal {
+      width: 50%;
+      margin: 0 auto;
+    }
+
+    .soal h2 {
+      color: #1565c0;
+    }
+
+    .soal p {
+      margin-bottom: 5px;
+    }
+
+    .soal .opsi {
+      margin-left: 20px;
+      margin-bottom: 15px;
+      color: #1976d2;
+    }
+
+    .soal .opsi label {
+      display: block;
+    }
+
+    .tombol {
+      text-align: center;
+      margin: 20px 0;
+    }
+
+    .tombol input[type="submit"] {
+      background-color: #e91e8c;
+      color: white;
+      border: none;
+      padding: 8px 20px;
+      border-radius: 5px;
+      margin: 0 5px;
+      cursor: pointer;
+    }
+
+    .tombol input[type="submit"]:hover {
+      background-color: #c2185b;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>REKAYASA PERANGKAT LUNAK</h1>
+  <h2>UAS SEMESTER GANJIL 2020 / 2021</h2>
+  <h3>Mata Pelajaran : Pemrograman Web</h3>
+
+  <div class="panel">
+    <img src="https://animesher.com/orig/0/81/817/8175/animesher.com_izumi-konata-girl-kawaii-817525.gif" width="200px">
+    <form>
+      <label>NIS :</label>
+      <input type="text" placeholder="NIS...">
+
+      <label>Nama :</label>
+      <input type="text" placeholder="Nama...">
+
+      <label>Jurusan :</label>
+      <select>
+        <option>Jurusan</option>
+        <option>Rekayasa Perangkat Lunak</option>
+        <option>Multimedia</option>
+        <option>Animasi</option>
+        <option>Broadcast TV</option>
+        <option>Teknik Komputer dan Jaringan</option>
+      </select>
+
+      <label>Kelas :</label>
+      <input type="text" placeholder="Kelas">
+    </form>
+  </div>
+
+  <div class="soal">
+    <h2>Contoh Soal</h2>
+
+    <p>1. Background di HTML digunakan untuk ?</p>
+    <div class="opsi">
+      <label><input type="radio" name="s1"> Membuat judul di table</label>
+      <label><input type="radio" name="s1"> Membuat latar belakang table</label>
+      <label><input type="radio" name="s1"> Membuat kolom di tabel</label>
+      <label><input type="radio" name="s1"> Membuat garis di tabel</label>
+    </div>
+
+    <p>2. Mana yang termasuk bahasa pemrograman ?</p>
+    <div class="opsi">
+      <label><input type="radio" name="s2"> HTML dan PHP</label>
+      <label><input type="radio" name="s2"> HTML dan CSS</label>
+      <label><input type="radio" name="s2"> Semua Benar</label>
+      <label><input type="radio" name="s2"> Semua Salah</label>
+    </div>
+
+    <p>3. Kepanjangan HTML ?</p>
+    <div class="opsi">
+      <label><input type="radio" name="s3"> Hyper Transfer Marque Language</label>
+      <label><input type="radio" name="s3"> Hyper Text Marque Language</label>
+      <label><input type="radio" name="s3"> Hypertext Markup Language</label>
+      <label><input type="radio" name="s3"> Semua Salah</label>
+    </div>
+
+    <p>4. Posisi &lt;head&gt; pada HTML terletak di ?</p>
+    <div class="opsi">
+      <label><input type="radio" name="s4"> Setelah body</label>
+      <label><input type="radio" name="s4"> Sebelum body</label>
+      <label><input type="radio" name="s4"> Setelah &lt;/html&gt;</label>
+      <label><input type="radio" name="s4"> Setelah &lt;/body&gt;</label>
+    </div>
+
+    <p>5. Apa yang dimaksud dengan CMS ?</p>
+    <div class="opsi">
+      <label><input type="radio" name="s5"> Aplikasi membantu pembuatan web</label>
+      <label><input type="radio" name="s5"> Builder web</label>
+      <label><input type="radio" name="s5"> Semua benar</label>
+      <label><input type="radio" name="s5"> Semua salah</label>
+    </div>
+
+    <div class="tombol">
+      <input type="submit" value="Kirim">
+      <input type="submit" value="Submit">
+    </div>
+  </div>
+
+</body>
+</html>
